@@ -50,7 +50,7 @@ Technologies:
 * Python
 * Google Colab
 
-## Sprint 1 Scrum Meeting - 4/28/2021
+## Sprint 1 Scrum Meeting - 5/6/2021
 
 List of Attendees - Harshit Mittal, Shubham Sengar, John Blodgett
 
