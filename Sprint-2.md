@@ -1,4 +1,4 @@
-## Sprint 1 Scrum Meeting - 5/12/2021
+## Sprint 2 Scrum Meeting - 5/12/2021
 
 List of Attendees - Harshit Mittal, Shubham Sengar, John Blodgett
 
