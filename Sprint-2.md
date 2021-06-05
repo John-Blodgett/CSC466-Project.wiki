@@ -16,6 +16,23 @@ Notes:
 * Investigated relationships between properties of produced hashes and the algorithms that generated them
 * Talked about further plans to move into model training  
 
+## Sprint 2 Scrum Meeting - 5/19/2021
+
+List of Attendees - Harshit Mittal, Shubham Sengar, John Blodgett
+
+Scrum Master - Harshit Mittal
+
+Agenda: Sprint 2 standup meeting
+* In this meeting we plan on discussing our progress for our week 3 goals and set new goals for week 4
+* We will discuss what sklearn models to use for classification and what hyperparameters to tune
+
+Notes:
+* Completed goals:
+* Successfully implemented a KNN classifier 
+* Added a pipeline for cross validation to find what value for n_iterations gets the best results
+* Tried tuning different hyperparameters to assert which give the best increase in performance 
+* Discussed what other models to use for testing next week
+
 
 
 Goals for next week: 
