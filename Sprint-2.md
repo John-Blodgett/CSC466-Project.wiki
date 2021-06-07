@@ -16,6 +16,11 @@ Notes:
 * Investigated relationships between properties of produced hashes and the algorithms that generated them
 * Talked about further plans to move into model training  
 
+Goals for next week: 
+* Start training a model
+* Further explore relationships between hash outputs from different algorithms 
+
+
 ## Sprint 2 Scrum Meeting - 5/19/2021
 
 List of Attendees - Harshit Mittal, Shubham Sengar, John Blodgett
@@ -34,10 +39,6 @@ Notes:
 * Discussed what other models to use for testing next week
 
 
-
-Goals for next week: 
-* Start training a model
-* Further explore relationships between hash outputs from different algorithms 
 
 
 
